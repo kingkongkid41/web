@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form Validation</title>
+
+    <script>
+        function validateForm() {
+
+            var fname = document.forms["regForm"]["fname"].value;
+            var lname = document.forms["regForm"]["lname"].value;
+            var address = document.forms["regForm"]["address"].value;
+            var password = document.forms["regForm"]["password"].value;
+            var email = document.forms["regForm"]["email"].value;
+            var mobile = document.forms["regForm"]["mobile"].value;
+
+            // First Name Validation
+            var namePattern = /^[A-Za-z]+$/;
+            if (!namePattern.test(fname) || fname.length < 6) {
+                alert("First Name should contain only alphabets and at least 6 characters.");
+                return false;
+            }
+
+            // Last Name Validation
+            if (lname == "") {
+                alert("Last Name cannot be empty.");
+                return false;
+            }
+
+            // Address Validation
+            if (address == "") {
+                alert("Address cannot be empty.");
+                return false;
+            }
+
+            // Password Validation
+            if (password.length < 6) {
+                alert("Password should be at least 6 characters long.");
+                return false;
+            }
+
+            // Email Validation
+            var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                alert("Enter a valid Email ID.");
+                return false;
+            }
+
+            // Mobile Number Validation
+            var mobilePattern = /^[0-9]{10}$/;
+            if (!mobilePattern.test(mobile)) {
+                alert("Mobile Number should contain exactly 10 digits.");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+
+<h2>Registration Form</h2>
+
+<form name="regForm" onsubmit="return validateForm()">
+
+    First Name:
+    <input type="text" name="fname"><br><br>
+
+    Last Name:
+    <input type="text" name="lname"><br><br>
+
+    Address:
+    <textarea name="address"></textarea><br><br>
+
+    Password:
+    <input type="password" name="password"><br><br>
+
+    Email:
+    <input type="text" name="email"><br><br>
+
+    Mobile Number:
+    <input type="text" name="mobile"><br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

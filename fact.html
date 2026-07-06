@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial using JavaScript</title>
+
+    <script>
+        function findFactorial() {
+            // Get input from user
+            var n = prompt("Enter a number:");
+
+            // Initialize factorial
+            var fact = 1;
+
+            // Calculate factorial
+            for (var i = 1; i <= n; i++) {
+                fact = fact * i;
+            }
+
+            // Display result
+            alert("Factorial of " + n + " is " + fact);
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Factorial using JavaScript</h2>
+
+    <button onclick="findFactorial()">Find Factorial</button>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas Graphics</title>
+</head>
+<body>
+
+<h2>Rectangle and Circle using Canvas</h2>
+
+<canvas id="myCanvas" width="500" height="300" style="border:1px solid black;">
+    Your browser does not support the canvas element.
+</canvas>
+
+<script>
+    // Get the canvas element
+    var canvas = document.getElementById("myCanvas");
+
+    // Get the 2D drawing context
+    var ctx = canvas.getContext("2d");
+
+    // Draw Rectangle
+    ctx.fillStyle = "blue";
+    ctx.fillRect(50, 50, 150, 100);
+
+    // Draw Circle
+    ctx.beginPath();
+    ctx.arc(300, 100, 50, 0, 2 * Math.PI);
+    ctx.fillStyle = "red";
+    ctx.fill();
+    ctx.stroke();
+
+</script>
+
+</body>
+</html>

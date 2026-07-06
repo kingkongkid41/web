@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Date using JavaScript</title>
+
+    <script>
+        function displayDate() {
+            // Create a Date object
+            var today = new Date();
+
+            // Display the date in the textbox
+            document.getElementById("dateBox").value = today;
+
+            // Display a pop-up message
+            alert("Current Date Displayed Successfully!");
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Display Current Date</h2>
+
+    <input type="text" id="dateBox" size="40" readonly>
+    <br><br>
+
+    <button onclick="displayDate()">Display Date</button>
+
+</body>
+</html>
